@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+*.tar.bz2
+LJSpeech-1.1/
+checkpoints/
+*.pt
+*.npy
+*.zip
+mfa_corpus/
+mfa_output/
+hifigan_data/
+.ipynb_checkpoints/

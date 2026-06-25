@@ -1,0 +1,11 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+librosa>=0.10.0
+soundfile
+numpy
+pandas
+tqdm
+scikit-learn
+g2p_en
+textgrid
+matplotlib
